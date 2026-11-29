@@ -1,11 +1,11 @@
 # OPERATION KHRENOLENINA
-### HRENO-007 — Anomalous Historical Entity Containment & Humanitarian Liberation Initiative
+### OLENINA-007 — Anomalous Historical Entity Containment & Humanitarian Liberation Initiative
 
 **Universe:** VeloMatrix  
 **Institution:** Institute of Khrenology  
 **Research Domain:** Historical Anomalies / Applied Khrenology / Anomalous Entity Studies  
-**Case ID:** HRENO-007  
-**Anomaly ID:** SCP-HRENO-007  
+**Case ID:** OLENINA-007  
+**Anomaly ID:** SCP-OLENINA-007  
 **Status:** Open  
 **Classification:** Fictional Anomalous Case File
 
@@ -17,7 +17,7 @@
 
 Operation KHRENOLENINA is a fictional Khrenological investigation into a hypothetical historical anomaly involving Vladimir Ilyich Lenin.
 
-According to the premise, Lenin (designated HRENO-007) remains biologically alive in a state of prolonged deep coma inside the Lenin Mausoleum in Moscow.
+According to the premise, Lenin (designated OLENINA-007) remains biologically alive in a state of prolonged deep coma inside the Lenin Mausoleum in Moscow.
 
 The subject is allegedly maintained in an anomalous state of preservation and guarded by a mysterious security formation designated **GREMLIN-KREMLINS**.
 
@@ -35,7 +35,7 @@ This document is entirely fictional and belongs to the satirical VeloMatrix univ
 
 | Field | Value |
 |---|---|
-| Anomaly designation | SCP-HRENO-007 |
+| Anomaly designation | SCP-OLENINA-007 |
 | Operational designation | LENIN-007 |
 | Common name | Khrenolenina |
 | Anomaly type | Biological / Historical / Institutional |
@@ -49,7 +49,7 @@ This document is entirely fictional and belongs to the satirical VeloMatrix univ
 
 **Proposed Object Class: Thaumiel**
 
-In this fictional classification, Thaumiel is provisionally assigned because HRENO-007 may have significance beyond an isolated anomaly.
+In this fictional classification, Thaumiel is provisionally assigned because OLENINA-007 may have significance beyond an isolated anomaly.
 
 The subject potentially represents an anomalous connection between:
 
@@ -75,7 +75,7 @@ The classification remains provisional pending further investigation.
 
 # 3. Special Containment Procedures
 
-SCP-HRENO-007 is considered to be located within the Lenin Mausoleum.
+SCP-OLENINA-007 is considered to be located within the Lenin Mausoleum.
 
 The Institute of Khrenology recognizes that the alleged containment infrastructure is controlled by external institutional actors.
 
@@ -97,7 +97,7 @@ The primary containment concern is the institutional preservation of an unresolv
 
 # 4. Anomalous Properties
 
-SCP-HRENO-007 is associated with four hypothetical anomalous properties.
+SCP-OLENINA-007 is associated with four hypothetical anomalous properties.
 
 ### AP-007: Biological Persistence
 
@@ -128,11 +128,11 @@ This contradiction constitutes the primary subject of Khrenological investigatio
 
 # 5. Associated Anomalous Entity: GREMLIN-KREMLINS
 
-**Designation:** SCP-HRENO-007-A  
+**Designation:** SCP-OLENINA-007-A  
 **Entity Type:** Institutional / Collective  
 **Threat Classification:** Undetermined
 
-GREMLIN-KREMLINS is the provisional designation for the fictional security formation allegedly responsible for maintaining the containment of SCP-HRENO-007.
+GREMLIN-KREMLINS is the provisional designation for the fictional security formation allegedly responsible for maintaining the containment of SCP-OLENINA-007.
 
 Its organizational structure, command authority, and precise relationship with the subject remain undefined.
 
@@ -195,11 +195,11 @@ VeloMatrix
     |       |
     |       +-- Operation KHRENOLENINA
     |               |
-    |               +-- SCP-HRENO-007
+    |               +-- SCP-OLENINA-007
     |               |       |
     |               |       +-- LENIN-007
     |               |
-    |               +-- SCP-HRENO-007-A
+    |               +-- SCP-OLENINA-007-A
     |                       |
     |                       +-- GREMLIN-KREMLINS
     |
@@ -310,7 +310,7 @@ A proposition does not need to be reasonable to become a subject of systematic i
 
 The contradiction between historical death and hypothetical biological persistence provides an ideal foundational case for studying the relationship between reality, institutional authority, and collective mythology.
 
-**SCP-HRENO-007 remains an open fictional research case.**
+**SCP-OLENINA-007 remains an open fictional research case.**
 
 ---
 
