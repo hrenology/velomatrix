@@ -1,222 +1,316 @@
 # OPERATION KHRENOLENINA
-### HRENO-001 — Humanitarian Anomalous Liberation Initiative
+### HRENO-007 — Anomalous Historical Entity Containment & Humanitarian Liberation Initiative
 
 **Universe:** VeloMatrix  
 **Institution:** Institute of Khrenology  
-**Research Domain:** Historical Anomalies / Political Mythology / Applied Khrenology  
-**Case Status:** Open  
-**Classification:** Fictional Khrenological Case Study
+**Research Domain:** Historical Anomalies / Applied Khrenology / Anomalous Entity Studies  
+**Case ID:** HRENO-007  
+**Anomaly ID:** SCP-HRENO-007  
+**Status:** Open  
+**Classification:** Fictional Anomalous Case File
 
 > **History may declare someone dead. Khrenology reserves the right to investigate.**
 
 ---
 
-## 1. Overview
+# 1. Executive Summary
 
-**Operation KHRENOLENINA** is a fictional Khrenological humanitarian initiative investigating an extraordinary historical anomaly: the possibility that Vladimir Ilyich Lenin remains alive in a state of deep coma inside the Lenin Mausoleum in Moscow.
+Operation KHRENOLENINA is a fictional Khrenological investigation into a hypothetical historical anomaly involving Vladimir Ilyich Lenin.
 
-According to the hypothetical premise of the investigation, the subject, designated **LENIN-001**, has remained in prolonged anomalous preservation while being guarded by a mysterious security formation known as the **Gremlin-Kremlins**.
+According to the premise, Lenin (designated HRENO-007) remains biologically alive in a state of prolonged deep coma inside the Lenin Mausoleum in Moscow.
 
-The operation explores the boundaries between historical fact, institutional mythology, political ownership, biological preservation, and humanitarian responsibility.
+The subject is allegedly maintained in an anomalous state of preservation and guarded by a mysterious security formation designated **GREMLIN-KREMLINS**.
 
-Its central question is deceptively simple:
+The Institute of Khrenology classifies this situation as a combined biological, historical, political, and institutional anomaly.
 
-**What if history's most famous deceased revolutionary is actually still waiting to wake up?**
+The primary objective is to investigate the anomaly and establish a humanitarian framework for the potential restoration of the subject's autonomy.
 
-The Institute of Khrenology approaches this proposition not as an established historical fact, but as a structured thought experiment and subject of satirical investigation.
-
----
-
-## 2. Mission Statement
-
-To investigate the hypothetical condition of LENIN-001, examine the institutional mechanisms maintaining his historical containment, and formulate a humanitarian framework for the restoration of individual autonomy.
-
-The operation does not assume that historical resurrection is possible.
-
-It investigates what happens when an institution becomes more invested in preserving a historical symbol than in acknowledging the individual behind it.
+This document is entirely fictional and belongs to the satirical VeloMatrix universe.
 
 ---
 
-## 3. Subject Profile
+# 2. SCP Formalisation
 
-| Attribute | Designation |
+## 2.1. Anomaly Identification
+
+| Field | Value |
 |---|---|
-| Subject ID | LENIN-001 |
-| Historical identity | Vladimir Ilyich Lenin |
+| Anomaly designation | SCP-HRENO-007 |
+| Operational designation | LENIN-007 |
+| Common name | Khrenolenina |
+| Anomaly type | Biological / Historical / Institutional |
 | Associated location | Lenin Mausoleum, Moscow |
-| Hypothetical condition | Prolonged coma |
-| Anomaly category | Historical / Biological / Institutional |
-| Associated security entity | Gremlin-Kremlins |
-| Investigation authority | Institute of Khrenology |
-| Case reference | HRENO-001 |
+| Primary associated entity | GREMLIN-KREMLINS |
+| Discovering institution | Institute of Khrenology |
+| Case status | Open |
+| Risk classification | Pending investigation |
 
-**Important:** All anomalous claims in this document belong to the fictional premise of the VeloMatrix universe.
+## 2.2. Object Class
 
----
+**Proposed Object Class: Thaumiel**
 
-## 4. The Gremlin-Kremlins
+In this fictional classification, Thaumiel is provisionally assigned because HRENO-007 may have significance beyond an isolated anomaly.
 
-### Primary Institutional Antagonist
+The subject potentially represents an anomalous connection between:
 
-The Gremlin-Kremlins are a fictional security formation associated with the containment and protection of LENIN-001.
+- Biological preservation.
+- Historical continuity.
+- Political mythology.
+- Institutional control.
+- Collective historical memory.
 
-Their existence introduces an additional layer of institutional absurdity:
+The classification remains provisional pending further investigation.
 
-- Who authorized their mission?
-- What exactly are they protecting?
-- Is the subject being protected, contained, or exhibited?
-- Does an institution have the right to indefinitely preserve an individual's historical identity?
+### Secondary Classification
 
-Their organizational structure and motivations remain deliberately ambiguous.
+**Anomaly Category:** HISTORICAL-PERSISTENCE
 
-The Gremlin-Kremlins represent the institutional tendency to protect established narratives regardless of whether those narratives continue to serve their original purpose.
+**Containment Complexity:** Institutional
 
----
+**Ontological Stability:** Undetermined
 
-## 5. Operational Objectives
-
-The investigation is structured around five objectives.
-
-### Objective 1 — Establish the Anomaly
-
-Examine the hypothetical biological and historical circumstances surrounding LENIN-001.
-
-### Objective 2 — Investigate Institutional Containment
-
-Understand the relationship between the subject, the mausoleum, and the fictional security formation.
-
-### Objective 3 — Examine Historical Ownership
-
-Investigate the philosophical contradiction between an individual's autonomy and the collective ownership of their historical image.
-
-### Objective 4 — Formulate a Humanitarian Framework
-
-Develop principles for protecting individual autonomy independently of political symbolism.
-
-### Objective 5 — Resolve the Historical Paradox
-
-Determine whether the hypothetical liberation of LENIN-001 would represent a medical, humanitarian, political, or ontological event.
+**Humanitarian Priority:** Critical
 
 ---
 
-## 6. Khrenological Research Framework
+# 3. Special Containment Procedures
 
-Operation KHRENOLENINA demonstrates the practical application of Khrenology.
+SCP-HRENO-007 is considered to be located within the Lenin Mausoleum.
 
-Its research methodology includes:
+The Institute of Khrenology recognizes that the alleged containment infrastructure is controlled by external institutional actors.
 
-| Research Area | Investigation Focus |
+The Institute does not claim operational authority over the location.
+
+The following fictional research procedures are established:
+
+1. Maintain a documented record of all available historical and medical information.
+2. Distinguish verified historical facts from hypothetical anomaly properties.
+3. Document the institutional role of GREMLIN-KREMLINS.
+4. Preserve the subject's hypothetical identity as an individual rather than merely a historical symbol.
+5. Ensure that any proposed humanitarian intervention prioritizes medical ethics, consent, and civilian safety.
+
+No physical intervention is authorized under this research framework.
+
+The primary containment concern is the institutional preservation of an unresolved historical narrative.
+
+---
+
+# 4. Anomalous Properties
+
+SCP-HRENO-007 is associated with four hypothetical anomalous properties.
+
+### AP-007: Biological Persistence
+
+The subject is hypothesized to remain biologically alive despite an extraordinarily prolonged period of unconsciousness.
+
+This property has not been independently verified.
+
+### AP-002: Historical Immobilization
+
+The subject's historical identity is maintained in a permanent institutional context.
+
+The individual is represented as a historical symbol rather than an autonomous person.
+
+### AP-003: Institutional Dependency
+
+The hypothetical anomaly is inseparable from the institutional infrastructure responsible for its preservation.
+
+### AP-004: Ontological Contradiction
+
+The subject simultaneously occupies two conceptual states:
+
+- Historically deceased.
+- Hypothetically biologically alive.
+
+This contradiction constitutes the primary subject of Khrenological investigation.
+
+---
+
+# 5. Associated Anomalous Entity: GREMLIN-KREMLINS
+
+**Designation:** SCP-HRENO-007-A  
+**Entity Type:** Institutional / Collective  
+**Threat Classification:** Undetermined
+
+GREMLIN-KREMLINS is the provisional designation for the fictional security formation allegedly responsible for maintaining the containment of SCP-HRENO-007.
+
+Its organizational structure, command authority, and precise relationship with the subject remain undefined.
+
+### Research questions
+
+- Is the entity protecting the subject or the historical narrative?
+- Does its mandate originate from a medical, political, or institutional authority?
+- Can an institution become dependent on the continued existence of an anomaly?
+- What happens if the anomaly ceases to serve its institutional purpose?
+
+The Institute considers GREMLIN-KREMLINS a potentially independent institutional anomaly.
+
+---
+
+# 6. Humanitarian Liberation Doctrine
+
+The Institute distinguishes between three possible outcomes.
+
+| Scenario | Description |
 |---|---|
-| Historical Khrenology | The preservation of historical narratives |
-| Biological Khrenology | Hypothetical anomalous preservation |
-| Political Khrenology | Institutional ownership of historical figures |
-| Institutional Khrenology | Bureaucratic mechanisms of containment |
-| Humanitarian Khrenology | Individual autonomy and dignity |
-| Ontological Khrenology | The distinction between historical existence and institutional representation |
+| Containment continuity | Existing institutional conditions remain unchanged. |
+| Medical reassessment | The hypothetical biological condition is independently investigated. |
+| Humanitarian liberation | The subject's autonomy and dignity become the primary consideration. |
 
-The objective is not to eliminate absurdity.
+The third scenario is the normative objective of Operation KHRENOLENINA.
 
-It is to make absurdity structurally understandable.
+**Liberation does not imply resurrection.**
 
----
+**Liberation does not imply political restoration.**
 
-## 7. Ethical Doctrine
-
-The operation is based on three principles:
-
-**1. Individual Autonomy**
-
-A historical figure remains an individual in the conceptual framework of the investigation, rather than merely an institutional symbol.
-
-**2. Humanitarian Primacy**
-
-Human dignity takes precedence over political symbolism.
-
-**3. Historical Non-Ownership**
-
-Historical significance does not automatically establish permanent institutional ownership of an individual.
-
-The operation distinguishes humanitarian liberation from political restoration.
-
-It does not advocate restoring Lenin to political power.
+**Liberation means restoring individual autonomy wherever possible.**
 
 ---
 
-## 8. VeloMatrix Integration
+# 7. Khrenological Classification
 
-Operation KHRENOLENINA belongs to the broader VeloMatrix universe.
+The case introduces a dedicated anomaly taxonomy.
 
-Its conceptual connections include:
+| Dimension | Classification |
+|---|---|
+| Biological | BIO-PERSISTENCE |
+| Historical | HISTORICAL-PERSISTENCE |
+| Political | POLITICAL-SYMBOLISM |
+| Institutional | INSTITUTIONAL-CONTAINMENT |
+| Ontological | ONTOLOGICAL-CONTRADICTION |
+| Humanitarian | AUTONOMY-DEPRIVATION |
 
-- **Khrenology:** The systematic study of phenomena that defy common sense but lend themselves to systematization.
-- **Institutional Absurdism:** The transformation of contradictions into permanent bureaucratic structures.
-- **Romanic Geopolitics:** The relationship between historical mythology, sovereignty, and political symbolism.
-- **AI–VA:** Potential participation of artificial intelligence governed by Various Artists in the analysis and interpretation of the case.
-- **Administration of Galactic Space:** A possible future jurisdictional authority for cases involving anomalous historical entities.
-
-The case can also serve as a template for future Khrenological investigations.
+These categories may be reused in future VeloMatrix anomalous case studies.
 
 ---
 
-## 9. Research Status
+# 8. Ontological Model
+
+The principal entities and relationships are:
+
+```text
+VeloMatrix
+    |
+    +-- Institute of Khrenology
+    |       |
+    |       +-- Operation KHRENOLENINA
+    |               |
+    |               +-- SCP-HRENO-007
+    |               |       |
+    |               |       +-- LENIN-007
+    |               |
+    |               +-- SCP-HRENO-007-A
+    |                       |
+    |                       +-- GREMLIN-KREMLINS
+    |
+    +-- Khrenological Research
+            |
+            +-- Historical Anomalies
+            +-- Biological Persistence
+            +-- Institutional Absurdism
+            +-- Ontological Contradictions
+```
+
+### Core relationships
+
+- `classified_as`
+- `associated_with`
+- `contained_within`
+- `hypothesized_to_be`
+- `investigated_by`
+- `protected_by`
+- `symbolically_represented_by`
+- `potentially_deprived_of`
+
+---
+
+# 9. Research Workstreams
 
 | Workstream | Status |
 |---|---|
-| Subject identification | Conceptually established |
-| Anomaly classification | Preliminary |
-| Gremlin-Kremlins profile | Under investigation |
+| Historical identification | Established |
+| Biological anomaly hypothesis | Unverified |
 | Institutional analysis | Open |
-| Humanitarian doctrine | Defined |
-| Ontological implications | Open |
+| GREMLIN-KREMLINS classification | Preliminary |
+| Ontological analysis | Open |
+| Humanitarian framework | Established |
+| Object classification | Provisional |
 | Case resolution | Pending |
 
 ---
 
-## 10. Expected Research Outputs
+# 10. Relationship with the VeloMatrix Universe
 
-The operation may generate the following publications:
+Operation KHRENOLENINA establishes a reusable framework for anomalous research throughout VeloMatrix.
 
-1. **LENIN-001: The Historical Anomaly** — a conceptual investigation.
-2. **The Gremlin-Kremlins: Institutional Anatomy of Containment** — an institutional study.
-3. **The Mausoleum Paradox** — a philosophical examination of historical ownership.
-4. **Humanitarian Liberation Protocol** — a fictional ethical framework.
-5. **The Post-Leninian Continuity Problem** — a speculative geopolitical analysis.
+Its conceptual dependencies include:
+
+- **Khrenology:** Systematic investigation of phenomena that defy common sense but lend themselves to systematization.
+- **Institutional Absurdism:** Analysis of institutions that preserve contradictions.
+- **Romanic Geopolitics:** Investigation of historical mythology and political symbolism.
+- **AI–VA:** Artificial Intelligence governed by Various Artists, potentially assisting with anomalous knowledge classification.
+- **Administration of Galactic Space:** A possible future authority for anomalies extending beyond conventional terrestrial jurisdiction.
 
 ---
 
-## 11. Repository Structure
+# 11. Repository Structure
 
 ```text
 operations/
 └── khrenolenina/
     ├── README.md
+    │
+    ├── scp/
+    │   ├── anomaly-profile.md
+    │   ├── containment-procedures.md
+    │   ├── object-classification.md
+    │   └── incident-reports/
+    │
     ├── ontology/
     │   ├── entities.md
     │   ├── relationships.md
-    │   └── anomaly-classification.md
+    │   └── anomaly-taxonomy.md
+    │
     ├── research/
-    │   ├── lenin-001.md
+    │   ├── lenin-007.md
     │   ├── gremlin-kremlins.md
     │   └── mausoleum-paradox.md
+    │
     ├── doctrine/
     │   └── humanitarian-liberation.md
+    │
     └── narrative/
-        └── operation-history.md
+        ├── operation-history.md
+        └── incident-log.md
 ```
 
 ---
 
-## 12. Final Khrenological Position
+# 12. Future Development
 
-Operation KHRENOLENINA is not fundamentally about Lenin.
+Potential extensions:
 
-It is about the absurdity of institutions that preserve historical representations while potentially forgetting the human beings those representations originally represented.
+- Formal anomaly ontology using RDF/OWL.
+- Standardized Khrenological anomaly classification.
+- Cross-referenced anomaly registry.
+- Fictional containment incident reports.
+- Institutional anomaly profiles.
+- AI-assisted anomaly classification.
+- Interoperability between VeloMatrix ontology and SCP-inspired documentation.
 
-It challenges the boundary between historical memory and institutional mythology.
+The long-term objective is to establish a coherent anomalous knowledge system rather than a collection of unrelated fictional cases.
 
-It demonstrates that even the most absurd proposition can become a subject of structured investigation.
+---
 
-**The Institute of Khrenology maintains HRENO-001 as an open fictional research case.**
+# 13. Final Khrenological Position
+
+Operation KHRENOLENINA demonstrates a fundamental principle of Khrenology:
+
+A proposition does not need to be reasonable to become a subject of systematic investigation.
+
+The contradiction between historical death and hypothetical biological persistence provides an ideal foundational case for studying the relationship between reality, institutional authority, and collective mythology.
+
+**SCP-HRENO-007 remains an open fictional research case.**
 
 ---
 
