@@ -1,6 +1,6 @@
 # VeloMatrix
 
-### The Velocity Matrix as a universe
+### The Velocity Matrix is a Universe
 
 Imagine a cosmos where velocity, not space or time, is the fundamental quantity. Everything that exists is a pattern of motion, and position is just a derived bookkeeping convention.
 
